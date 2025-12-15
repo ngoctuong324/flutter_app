@@ -14,11 +14,35 @@ class AppDrawer extends StatelessWidget {
       child: ListView(
         padding: EdgeInsets.zero,
         children: [
-          const DrawerHeader(
-            decoration: BoxDecoration(color: Colors.cyanAccent),
-            child: Text(
-              "Menu Bài Tập",
-              style: TextStyle(color: Colors.black, fontSize: 20),
+          DrawerHeader(
+            decoration: const BoxDecoration(color: Colors.cyanAccent),
+            child: Row(
+              children: [
+                CircleAvatar(
+                  radius: 40,
+                  backgroundImage: AssetImage('assets/img/logo.jpg'),
+                ),
+                const SizedBox(width: 16),
+                Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: const [
+                    Text(
+                      "Nguyễn Ngọc Tường",
+                      style: TextStyle(
+                        color: Colors.black,
+                        fontSize: 18,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                    SizedBox(height: 5),
+                    Text(
+                      "MSV: 22T1020505",
+                      style: TextStyle(color: Colors.black54, fontSize: 14),
+                    ),
+                  ],
+                ),
+              ],
             ),
           ),
 
@@ -79,7 +103,7 @@ class AppDrawer extends StatelessWidget {
             onTap: () => _go(context, "/bai13"),
           ),
           ListTile(
-            title: const Text("Bài 14 - User Login (API)"),
+            title: const Text("Bài 14 - User Login API"),
             onTap: () => _go(context, "/bai14"),
           ),
         ],

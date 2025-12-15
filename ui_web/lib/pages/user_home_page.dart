@@ -197,9 +197,9 @@ class UserHomePage extends StatelessWidget {
                     icon: Icons.refresh,
                     label: "Refresh Token",
                     onTap: () {
-                      ScaffoldMessenger.of(context).showSnackBar(
-                        const SnackBar(content: Text("Chưa triển khai")),
-                      );
+                      ScaffoldMessenger.of(
+                        context,
+                      ).showSnackBar(const SnackBar(content: Text("...")));
                     },
                   ),
                   const SizedBox(width: 15),
